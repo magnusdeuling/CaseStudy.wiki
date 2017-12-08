@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/iudaf226e48791i/GS%20Case%20Study.pdf?dl=0)
+b
